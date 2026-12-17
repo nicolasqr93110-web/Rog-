@@ -1,0 +1,6 @@
+{
+  "name": "Carest — Nicolas Rogé",
+  "description": "Assistant vocal professionnel Laurent propulsé par Gemini 4 Live pour promouvoir Nicolas Rogé et les produits Carest.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
